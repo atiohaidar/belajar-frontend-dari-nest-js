@@ -1,0 +1,5 @@
+{
+  "name": "NestJS Todo Frontend",
+  "description": "A comprehensive frontend for a NestJS application featuring Todo and Article management, with role-based access control for users and admins.",
+  "requestFramePermissions": []
+}
